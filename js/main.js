@@ -7,7 +7,7 @@ const tecnologias = [
     { icon: "mongodb", nombre: "MongoDB" },
     { icon: "mysql", nombre: "MySQL" },
     { icon: "postgresql", nombre: "PostgreSQL" },
-    { icon: "nodejs", nombre: "Node.js", badge: "Aprendiendo" }
+    { icon: "nodejs", nombre: "Node.js" }
 ];
 
 
